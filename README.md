@@ -38,6 +38,7 @@ This repository is a collection of all the resources and useful links me and oth
 
 ## Tooling
 
+- [**BestJSON:**](https://bestjson.com/) Format, validate, compare, and preview repairs to JSON locally in the browser, without an account.
 - [Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/)
 - [**Node Version Manager _(nvm)_:**](https://github.com/creationix/nvm/blob/master/README.md#installation-and-update) Recommended method of installing [Node.js and npm](https://nodejs.org). Allows you to easily switch between versions as well as lock a project down to a specific version using an [`.nvmrc` file](https://github.com/creationix/nvm#nvmrc).
 - [**Windows Subsystem for Linux _(WSL)_:**](https://docs.microsoft.com/en-us/windows/wsl/install-win10) I strongly recommend anybody on Windows 10 to start using WSL. If you're unsure which distrobution of Linux to run I recommend Ubuntu. This is not a resource hungry virtual machine. It will give you an environment much closer to what Linux and macOS users have and will reduce headaches moving forward.
